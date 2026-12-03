@@ -1,0 +1,625 @@
+{
+  "made": "2026-12-03T19:02",
+  "picks": {
+    "401873096": {
+      "id": "401873096",
+      "ganador": "LAR",
+      "confianza": 53,
+      "marcador": "20-23",
+      "resumen": "Duelo de defensas de élite que se decide por un detalle; los Rams, en casa y con más urgencia, se lo llevan por la mínima.",
+      "argumentos": [
+        "Las dos defensas son casi idénticas según la eficiencia EPA de ESPN: 71.9 para KC (2º) y 71.9 para LAR (3º), así que se esperan pocos puntos (O/U 43.5).",
+        "El ataque de carrera de los Rams es 3º de la liga con 142.8 yardas por partido (Blake Corum, 731 yardas) y les permite controlar el reloj frente a unos Chiefs que solo suman 22 sacks.",
+        "Los equipos especiales de KC son los peores de la liga (32º, 24.5) y además Butker no será el pateador titular: suben a Justin Tucker desde el equipo de prácticas.",
+        "Lo que más preocupa de los Rams son las 11 intercepciones de Stafford, frente a un KC que tiene +8 en diferencial de pérdidas (3º)."
+      ],
+      "factor_clave": "El pie: en un partido de 3 puntos, los equipos especiales de KC (32º) y su cambio de pateador pueden decidirlo.",
+      "destacados": {
+        "KC": [
+          {
+            "jugador": "Kenneth Walker III",
+            "posicion": "RB",
+            "motivo": "872 yardas y 7 TD; vuelve tras tres partidos de baja y entrenó al completo"
+          },
+          {
+            "jugador": "George Karlaftis",
+            "posicion": "DEF",
+            "motivo": "8 sacks, líder del pass rush de la 2ª mejor defensa por EPA"
+          }
+        ],
+        "LAR": [
+          {
+            "jugador": "Puka Nacua",
+            "posicion": "WR",
+            "motivo": "70 recepciones y 715 yardas; sin Davante Adams (IR), acapara los envíos"
+          },
+          {
+            "jugador": "Byron Young",
+            "posicion": "DEF",
+            "motivo": "6.5 sacks contra una línea de KC sin Trey Smith ni Jaylon Moore"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS se inclina por los Rams contra el spread (4 a 2), mientras que en TRENDZONE hay quien confía en Reid tras una derrota y quien prefiere la urgencia de los Rams. Coincido en que habrá pocos puntos y concluyo que el factor campo y los equipos especiales inclinan la balanza hacia LAR.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/",
+        "https://www.kctv5.com/2026/11/30/walker-listed-full-participant-chiefs-prep-rams/",
+        "https://www.thefantasyfootballers.com/news/650903/kenneth-walker-iii-ready-for-thursday-after-full-practice/"
+      ]
+    },
+    "401873098": {
+      "id": "401873098",
+      "ganador": "DET",
+      "confianza": 78,
+      "marcador": "30-20",
+      "resumen": "Detroit, dolido tras perder en Chicago, debería imponer su ataque ante unos Falcons sin rumbo.",
+      "argumentos": [
+        "DET es 1º en yardas por partido (419.5) y 5º en ataque por EPA (68.6), y se enfrenta a la 26ª defensa (44.7).",
+        "Los Falcons tienen el peor diferencial de pérdidas de la liga (-13) y Penix ya lleva 10 intercepciones, ante unos Lions que son 2º en sacks (40).",
+        "Atlanta solo ha ganado 1 de 6 partidos en casa y es 26º en conversión de 3er down (34.82%).",
+        "El punto débil de DET es su defensa (21º por EPA): Bijan Robinson (1,102 yardas) puede mantener el partido vivo un rato."
+      ],
+      "factor_clave": "La presión de Detroit (40 sacks) contra un Penix que regala balones.",
+      "destacados": {
+        "DET": [
+          {
+            "jugador": "Jahmyr Gibbs",
+            "posicion": "RB",
+            "motivo": "1,303 yardas y 16 TD de carrera"
+          },
+          {
+            "jugador": "Amon-Ra St. Brown",
+            "posicion": "WR",
+            "motivo": "77 recepciones, 938 yardas y 8 TD"
+          }
+        ],
+        "ATL": [
+          {
+            "jugador": "Bijan Robinson",
+            "posicion": "RB",
+            "motivo": "1,102 yardas; ATL es 6º en carrera"
+          },
+          {
+            "jugador": "Drake London",
+            "posicion": "WR",
+            "motivo": "909 yardas, principal amenaza aérea"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS va con DET -5.5 por 5 a 1 y en TRENDZONE ven a Detroit con ganas de una victoria contundente. Concluyo que la línea se queda corta y que DET gana con holgura.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873100": {
+      "id": "401873100",
+      "ganador": "CHI",
+      "confianza": 53,
+      "marcador": "21-24",
+      "resumen": "Choque entre aspirantes muy igualado; el ambiente de Soldier Field y la presión de Chicago deciden por poco.",
+      "argumentos": [
+        "JAX tiene la mejor eficiencia total de la liga (72.5), pero CHI responde con 33 sacks (5º) frente a una defensa jaguar que solo suma 21 (28º).",
+        "Chicago es 4º en yardas de carrera (142.7) y 4º en conversión de 3er down (45.46%), lo que le permite dominar la posesión.",
+        "El talón de Aquiles de los Bears es la zona roja: solo convierten el 77.78% (30º), frente al 90% de JAX (6º).",
+        "Bhayshul Tuten, Parker Washington y Brenton Strange están en duda, lo que recorta las armas de Lawrence."
+      ],
+      "factor_clave": "Las pérdidas: JAX (+8) contra CHI (-4); si Caleb Williams regala el balón, ganan los Jaguars.",
+      "destacados": {
+        "JAX": [
+          {
+            "jugador": "Trevor Lawrence",
+            "posicion": "QB",
+            "motivo": "22 TD y 7 INT, 2,843 yardas"
+          },
+          {
+            "jugador": "Foyesade Oluokun",
+            "posicion": "DEF",
+            "motivo": "84 placajes en la 4ª defensa por EPA"
+          }
+        ],
+        "CHI": [
+          {
+            "jugador": "D'Andre Swift",
+            "posicion": "RB",
+            "motivo": "692 yardas y 11 TD"
+          },
+          {
+            "jugador": "Luther Burden III",
+            "posicion": "WR",
+            "motivo": "54 recepciones y 698 yardas"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS respalda a CHI -3.5 por 5 a 1, mientras que TRENDZONE se pasa en bloque a los Jaguars porque Chicago gana siempre por la mínima. Concluyo que es casi un 50/50 y me quedo con el local, aunque cubrir el -3 es dudoso.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873097": {
+      "id": "401873097",
+      "ganador": "CIN",
+      "confianza": 74,
+      "marcador": "26-16",
+      "resumen": "Si juega Burrow, el ataque aéreo de Cincinnati es demasiado para el ataque de Cleveland.",
+      "argumentos": [
+        "CIN es 1º en yardas de pase (282.4) y 3º en ataque por EPA (71.0); Burrow suma 30 TD y solo 6 INT.",
+        "CLE es 29º en puntos (18.3) y 28º en zona roja (80%), y su situación en el puesto de QB genera dudas.",
+        "La defensa de los Browns (10º por EPA, 33 sacks) es lo único que puede frenar el partido, frente a una línea de CIN que sufre.",
+        "Hay un riesgo: Burrow y Tee Higgins figuran como dudosos en el parte oficial."
+      ],
+      "factor_clave": "El estado de Joe Burrow: con él, CIN cubre; sin él, el partido se iguala mucho.",
+      "destacados": {
+        "CIN": [
+          {
+            "jugador": "Ja'Marr Chase",
+            "posicion": "WR",
+            "motivo": "70 recepciones, 924 yardas y 7 TD"
+          },
+          {
+            "jugador": "Boye Mafe",
+            "posicion": "DEF",
+            "motivo": "11.5 sacks"
+          }
+        ],
+        "CLE": [
+          {
+            "jugador": "Carson Schwesinger",
+            "posicion": "DEF",
+            "motivo": "116 placajes, líder de la defensa"
+          },
+          {
+            "jugador": "Harold Fannin Jr.",
+            "posicion": "TE",
+            "motivo": "50 recepciones y 596 yardas"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS está dividido 3 a 3 con el -7 y TRENDZONE no confía en el ataque de Cleveland. Concluyo que CIN gana, aunque con un margen ajustado al número.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873102": {
+      "id": "401873102",
+      "ganador": "WSH",
+      "confianza": 65,
+      "marcador": "24-16",
+      "resumen": "Washington, líder en pérdidas forzadas, debería aprovechar a la peor defensa de la liga.",
+      "argumentos": [
+        "TEN tiene la peor defensa por EPA (32º, 32.7) y no ha ganado en casa (0-5).",
+        "WSH es 1º en diferencial de pérdidas (+12) y 4º en balones recuperados (20).",
+        "El problema de los Commanders son el 3er down (31º, 33.56%) y la zona roja (26º), lo que puede mantener vivos a los Titans.",
+        "Por FPI, WSH (-2.1) está muy por encima de TEN (-6.6)."
+      ],
+      "factor_clave": "Que Jayden Daniels convierta en touchdowns lo que su defensa le regala en pérdidas.",
+      "destacados": {
+        "WSH": [
+          {
+            "jugador": "Jayden Daniels",
+            "posicion": "QB",
+            "motivo": "1,948 yardas de pase, 10 TD y 3 INT, además de 362 de carrera"
+          },
+          {
+            "jugador": "Sonny Styles",
+            "posicion": "DEF",
+            "motivo": "89 placajes"
+          }
+        ],
+        "TEN": [
+          {
+            "jugador": "Tony Pollard",
+            "posicion": "RB",
+            "motivo": "813 yardas y 6 TD"
+          },
+          {
+            "jugador": "Jacob Martin",
+            "posicion": "DEF",
+            "motivo": "8.5 sacks"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS se va 5 a 1 con TEN +5.5 mientras TRENDZONE ve la línea sospechosamente corta a favor de Washington. Concluyo que WSH gana, aunque el margen es incierto.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873099": {
+      "id": "401873099",
+      "ganador": "GB",
+      "confianza": 70,
+      "marcador": "23-16",
+      "resumen": "Green Bay gana a unos Saints sin Shough gracias a su defensa ladrona de balones.",
+      "argumentos": [
+        "GB es 2º en intercepciones (15) y en balones recuperados (21), frente a unos Saints con -9 en diferencial de pérdidas (30º).",
+        "Tyler Shough está fuera y jugará Spencer Rattler.",
+        "GB es 32º en carrera (65.9 yardas), así que depende del pase de Love (3,036 yardas, 21 TD).",
+        "Los Packers son 31º en zona roja (75%), lo que limita su margen de victoria."
+      ],
+      "factor_clave": "La vuelta de Josh Jacobs y Christian Watson para corregir el peor juego de carrera de la liga.",
+      "destacados": {
+        "GB": [
+          {
+            "jugador": "Christian Watson",
+            "posicion": "WR",
+            "motivo": "981 yardas y 8 TD; vuelve de la conmoción"
+          },
+          {
+            "jugador": "Jordan Love",
+            "posicion": "QB",
+            "motivo": "3,036 yardas y 21 TD"
+          }
+        ],
+        "NO": [
+          {
+            "jugador": "Chris Olave",
+            "posicion": "WR",
+            "motivo": "75 recepciones y 995 yardas"
+          },
+          {
+            "jugador": "Chase Young",
+            "posicion": "DEF",
+            "motivo": "9 sacks"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS va 5 a 1 con GB -7, mientras TRENDZONE cree que la línea es excesiva para estos Packers. Concluyo que GB gana, pero por menos de 7.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873095": {
+      "id": "401873095",
+      "ganador": "SF",
+      "confianza": 70,
+      "marcador": "27-20",
+      "resumen": "El ataque nº 1 por EPA debería imponerse a los Giants aunque la presencia de Purdy esté en duda.",
+      "argumentos": [
+        "SF es 1º en ataque por EPA (76.6), en 3er down (50.41%) y en zona roja (100%).",
+        "NYG es 29º en sacks (20), así que el QB de los 49ers tendrá tiempo.",
+        "Purdy (esguince de tobillo) está en duda, con un «50/50» según algunos informes; si no juega, el titular sería Mac Jones.",
+        "McCarthy lleva solo 4 TD de pase con los Giants, frente a una defensa de SF con 10 INT (7º)."
+      ],
+      "factor_clave": "Si juega Purdy o no: es la diferencia entre ganar con holgura y un partido apretado.",
+      "destacados": {
+        "SF": [
+          {
+            "jugador": "Christian McCaffrey",
+            "posicion": "RB",
+            "motivo": "623 yardas y 11 TD"
+          },
+          {
+            "jugador": "George Kittle",
+            "posicion": "TE",
+            "motivo": "646 yardas y 8 TD"
+          }
+        ],
+        "NYG": [
+          {
+            "jugador": "Malik Nabers",
+            "posicion": "WR",
+            "motivo": "69 recepciones y 824 yardas"
+          },
+          {
+            "jugador": "Cam Skattebo",
+            "posicion": "RB",
+            "motivo": "583 yardas y 4 TD"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, TRENDZONE va unánime con SF, mientras CBS prefiere NYG +6.5 por 4 a 2. Concluyo que SF gana, pero la duda de Purdy hace arriesgado el -6.5.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/",
+        "https://www.si.com/betting/brock-purdy-injury-update-leaves-star-qb-s-status-in-question-impacts-49ers-vs-giants-odds-for-week-13",
+        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-injury-update-week-13/1984430/"
+      ]
+    },
+    "401873101": {
+      "id": "401873101",
+      "ganador": "TB",
+      "confianza": 67,
+      "marcador": "13-20",
+      "resumen": "Partido feo de pocos puntos que Tampa gana con su carrera y su defensa ladrona.",
+      "argumentos": [
+        "TB es 1º en carrera (159.9 yardas) y 1º en intercepciones (16).",
+        "Los Chargers tienen el peor ataque por EPA (32º, 19.3) y Herbert ya lleva 11 INT.",
+        "TB es 32º en pase (155.1 yardas), lo que limita su margen y deja abierta la puerta trasera.",
+        "Las dos defensas suman pocos sacks (20 y 18), así que el partido se decidirá con el balón en las manos."
+      ],
+      "factor_clave": "Las intercepciones de Tampa contra un Herbert que regala balones.",
+      "destacados": {
+        "LAC": [
+          {
+            "jugador": "Omarion Hampton",
+            "posicion": "RB",
+            "motivo": "663 yardas y 5 TD"
+          },
+          {
+            "jugador": "Khalil Mack",
+            "posicion": "DEF",
+            "motivo": "3 sacks, líder de una defensa con poca presión"
+          }
+        ],
+        "TB": [
+          {
+            "jugador": "Bucky Irving",
+            "posicion": "RB",
+            "motivo": "1,037 yardas y 10 TD"
+          },
+          {
+            "jugador": "Josiah Trotter",
+            "posicion": "DEF",
+            "motivo": "100 placajes"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, tanto CBS (4 a 2) como TRENDZONE prefieren a LAC con los puntos porque los Bucs no merecen ser favoritos por tanto. Concluyo que gana TB, pero sin cubrir con claridad.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873103": {
+      "id": "401873103",
+      "ganador": "DEN",
+      "confianza": 88,
+      "marcador": "10-23",
+      "resumen": "Denver gana con su defensa, pero su ataque, el peor en yardas, hace difícil cubrir 16.5.",
+      "argumentos": [
+        "MIA tiene el peor FPI de la liga (-13.0) y es 32º en puntos (15.4).",
+        "DEN es 5-0 en casa y suma 32 sacks (8º), frente a una línea de MIA con Austin Jackson en duda.",
+        "Los Broncos son 32º en yardas (286.6) y en 3er down (33.09%), así que les cuesta despegarse.",
+        "El O/U de 36.5 refleja un partido de muy pocos puntos."
+      ],
+      "factor_clave": "Si el ataque de Bo Nix produce lo suficiente para despegarse en el marcador.",
+      "destacados": {
+        "MIA": [
+          {
+            "jugador": "Ollie Gordon II",
+            "posicion": "RB",
+            "motivo": "673 yardas y 4 TD"
+          },
+          {
+            "jugador": "Jacob Rodriguez",
+            "posicion": "DEF",
+            "motivo": "103 placajes"
+          }
+        ],
+        "DEN": [
+          {
+            "jugador": "Nik Bonitto",
+            "posicion": "DEF",
+            "motivo": "6 sacks"
+          },
+          {
+            "jugador": "Jonah Coleman",
+            "posicion": "RB",
+            "motivo": "6 TD de carrera"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS (4 a 2) y TRENDZONE prefieren a MIA +16.5 porque Denver no tiene ataque para golear. Concluyo que DEN gana con claridad, pero sin cubrir.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873104": {
+      "id": "401873104",
+      "ganador": "PHI",
+      "confianza": 60,
+      "marcador": "20-16",
+      "resumen": "Entre dos equipos en crisis, los Eagles se imponen por equipos especiales y por la ventaja en el QB.",
+      "argumentos": [
+        "ARI es 0-5 en casa y 30º en defensa por EPA (36.5).",
+        "Los equipos especiales de PHI son 8º (60.1), frente a los de ARI, que son 30º (30.6).",
+        "PHI también es mediocre: 31º en yardas (288) y 32º en balones recuperados (6).",
+        "Carson Beck es baja probable con ARI y jugará Minshew."
+      ],
+      "factor_clave": "Que Hurts aproveche la frágil defensa de Arizona.",
+      "destacados": {
+        "PHI": [
+          {
+            "jugador": "DeVonta Smith",
+            "posicion": "WR",
+            "motivo": "42 recepciones y 551 yardas"
+          },
+          {
+            "jugador": "Nolan Smith Jr.",
+            "posicion": "DEF",
+            "motivo": "6 sacks"
+          }
+        ],
+        "ARI": [
+          {
+            "jugador": "Trey McBride",
+            "posicion": "TE",
+            "motivo": "93 recepciones y 756 yardas"
+          },
+          {
+            "jugador": "Budda Baker",
+            "posicion": "DEF",
+            "motivo": "85 placajes"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, el consenso es total (6 a 0 en CBS y unanimidad en TRENDZONE) con PHI -4.5. Concluyo que Philadelphia gana, aunque con poco margen dado su pobre ataque.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873106": {
+      "id": "401873106",
+      "ganador": "MIN",
+      "confianza": 60,
+      "marcador": "19-23",
+      "resumen": "La mejor defensa y los mejores equipos especiales de la liga dan a Minnesota un triunfo corto.",
+      "argumentos": [
+        "MIN es 1º en defensa por EPA (73.0), en sacks (41) y en equipos especiales (76.8).",
+        "CAR es 8º en puntos (26.5) y Chuba Hubbard suma 1,029 yardas, frente a una defensa vikinga que es 22ª en carrera.",
+        "El ataque de MIN es 31º por EPA y 31º en zona roja (75%), así que le cuesta despegarse.",
+        "Los Panthers son 4-2 fuera de casa y tienen +4 en diferencial de pérdidas."
+      ],
+      "factor_clave": "La presión de Minnesota (41 sacks) contra Bryce Young.",
+      "destacados": {
+        "CAR": [
+          {
+            "jugador": "Chuba Hubbard",
+            "posicion": "RB",
+            "motivo": "1,029 yardas y 12 TD"
+          },
+          {
+            "jugador": "Tetairoa McMillan",
+            "posicion": "WR",
+            "motivo": "61 recepciones y 808 yardas"
+          }
+        ],
+        "MIN": [
+          {
+            "jugador": "Andrew Van Ginkel",
+            "posicion": "DEF",
+            "motivo": "10 sacks"
+          },
+          {
+            "jugador": "Justin Jefferson",
+            "posicion": "WR",
+            "motivo": "627 yardas y 4 TD"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS se inclina por CAR +6.5 (4 a 2) y TRENDZONE está dividido entre el blitz de Minnesota y la carrera de Carolina. Concluyo que MIN gana, aunque probablemente sin cubrir.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873105": {
+      "id": "401873105",
+      "ganador": "BUF",
+      "confianza": 78,
+      "marcador": "28-20",
+      "resumen": "Buffalo, invicto fuera de casa, es demasiado para unos Patriots irregulares.",
+      "argumentos": [
+        "BUF tiene el mejor FPI (5.9) y es 5-0 fuera de casa.",
+        "Su juego de carrera es 2º (148.6 yardas), con James Cook (1,177 yardas y 11 TD).",
+        "NE tiene -8 en diferencial de pérdidas (29º) y Drake Maye ya lleva 11 INT.",
+        "Los equipos especiales de BUF son 2º (75.2), por delante de los de NE (7º)."
+      ],
+      "factor_clave": "La carrera de Buffalo contra una defensa de NE que es 18ª por EPA.",
+      "destacados": {
+        "BUF": [
+          {
+            "jugador": "James Cook III",
+            "posicion": "RB",
+            "motivo": "1,177 yardas y 11 TD"
+          },
+          {
+            "jugador": "Greg Rousseau",
+            "posicion": "DEF",
+            "motivo": "11 sacks"
+          }
+        ],
+        "NE": [
+          {
+            "jugador": "Drake Maye",
+            "posicion": "QB",
+            "motivo": "18 TD y 2,330 yardas"
+          },
+          {
+            "jugador": "Elijah Ponder",
+            "posicion": "DEF",
+            "motivo": "8.5 sacks"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS está dividido 3 a 3 y TRENDZONE ve a los Bills cómodos. Concluyo que BUF gana con claridad.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873107": {
+      "id": "401873107",
+      "ganador": "PIT",
+      "confianza": 52,
+      "marcador": "20-21",
+      "resumen": "Partido trabado en el que el factor campo de Pittsburgh pesa más que el brazo de Stroud.",
+      "argumentos": [
+        "PIT es 5-0 en casa y tiene +8 en diferencial de pérdidas (3º).",
+        "HOU es 3º en sacks (35) y Stroud suma 24 TD con solo 4 INT.",
+        "El ataque de PIT es 20º por EPA, frente a una defensa texana que es 17ª.",
+        "Will Anderson Jr. (11.5 sacks) y David Montgomery están en duda."
+      ],
+      "factor_clave": "Si la presión de los Texans aparece contra una defensa de PIT que es 7ª por EPA.",
+      "destacados": {
+        "HOU": [
+          {
+            "jugador": "C.J. Stroud",
+            "posicion": "QB",
+            "motivo": "3,002 yardas, 24 TD y 4 INT"
+          },
+          {
+            "jugador": "Nico Collins",
+            "posicion": "WR",
+            "motivo": "638 yardas y 6 TD"
+          }
+        ],
+        "PIT": [
+          {
+            "jugador": "T.J. Watt",
+            "posicion": "DEF",
+            "motivo": "7.5 sacks"
+          },
+          {
+            "jugador": "Jaylen Warren",
+            "posicion": "RB",
+            "motivo": "793 yardas"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS va con PIT +2.5 por 4 a 2 y TRENDZONE está dividido entre el buen momento de Stroud y la teoría de que Pittsburgh es un equipo roto. Concluyo que el factor campo inclina por muy poco hacia PIT.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    },
+    "401873108": {
+      "id": "401873108",
+      "ganador": "SEA",
+      "confianza": 58,
+      "marcador": "26-30",
+      "resumen": "La defensa de Seattle sobrevive al mejor ataque anotador de la liga en un partido de muchos puntos.",
+      "argumentos": [
+        "DAL es 1º en puntos (31.3) y 2º en zona roja (95.83%), pero su defensa es 31ª por EPA (33.4).",
+        "SEA es 5º en defensa (69.9) y 4º en equipos especiales (66.4).",
+        "Darnold lleva 11 INT y Drew Lock está en IR, lo que deja a Seattle sin margen en el puesto de QB.",
+        "JSN (1,345 yardas y 11 TD) puede castigar a una defensa de DAL con solo 5 INT."
+      ],
+      "factor_clave": "Si Darnold protege el balón: Seattle gana si no hay pérdidas.",
+      "destacados": {
+        "DAL": [
+          {
+            "jugador": "CeeDee Lamb",
+            "posicion": "WR",
+            "motivo": "95 recepciones, 1,242 yardas y 9 TD"
+          },
+          {
+            "jugador": "Dak Prescott",
+            "posicion": "QB",
+            "motivo": "3,340 yardas y 27 TD"
+          }
+        ],
+        "SEA": [
+          {
+            "jugador": "Jaxon Smith-Njigba",
+            "posicion": "WR",
+            "motivo": "1,345 yardas y 11 TD"
+          },
+          {
+            "jugador": "Ernest Jones IV",
+            "posicion": "DEF",
+            "motivo": "108 placajes"
+          }
+        ]
+      },
+      "expertos": "Según mi análisis de CBS, TRENDZONE y 100Yardas, CBS se inclina por SEA -6.5 (4 a 2) y en TRENDZONE hay división entre el ataque de Dallas y la defensa de Seattle. Concluyo que SEA gana, aunque por menos de 6.5.",
+      "fuentes": [
+        "https://www.cbssports.com/nfl/picks/experts/"
+      ]
+    }
+  }
+}
